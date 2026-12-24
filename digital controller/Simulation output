@@ -1,0 +1,21 @@
+DIGITAL CONTROLLER SIMULATION
+--------------------------------------
+R EN A B | Y | Expected | Result
+0  0  0  0 | 0 |    0    | PASS
+0  0  0  1 | 0 |    0    | PASS
+0  0  1  0 | 0 |    0    | PASS
+0  0  1  1 | 0 |    0    | PASS
+0  1  0  0 | 0 |    0    | PASS
+0  1  0  1 | 0 |    0    | PASS
+0  1  1  0 | 0 |    0    | PASS
+0  1  1  1 | 1 |    1    | PASS
+1  0  0  0 | 0 |    0    | PASS
+1  0  0  1 | 0 |    0    | PASS
+1  0  1  0 | 0 |    0    | PASS
+1  0  1  1 | 0 |    0    | PASS
+1  1  0  0 | 0 |    0    | PASS
+1  1  0  1 | 0 |    0    | PASS
+1  1  1  0 | 0 |    0    | PASS
+1  1  1  1 | 0 |    0    | PASS
+--------------------------------------
+SIMULATION PASSED: 16/16 TESTS
